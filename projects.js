@@ -22,6 +22,27 @@
 
     var projects = [
         {
+            id: "orbit",
+            title: "Orbit",
+            order: 0,
+            categories: ["product", "brand"],
+            year: "2026",
+            featured: true,
+            kicker: "Semester project",
+            page: "orbit.html",
+            summary: "A bag-charm SD reader. I created the product idea, the product design, the Meta ads, and the landing page.",
+            blurb: "Orbit by Glow Gadget is a portable SD reader disguised as a stylish bag charm. Group semester project; my work was the idea, product design, Meta ads, and live site.",
+            lede: "Orbit is a portable SD reader disguised as a bag charm — so digicam photos can leave the camera before the night ends.",
+            cover: "img/orbit/hero-hand.jpg",
+            coverAlt: "A hand holding a phone with Orbit plugged in and photos added",
+            tags: ["Product Design", "Landing Page", "Meta Ads", "Brand"],
+            links: [
+                { label: "Live landing page", href: "https://tryglowgadget.vercel.app/" },
+                { label: "Full case study", href: "orbit.html" }
+            ],
+            sections: []
+        },
+        {
             id: "arkadium",
             title: "Arkadium",
             order: 1,
@@ -874,7 +895,7 @@
         categories: categories,
         categoryLabels: categoryLabels,
         projects: projects,
-        featuredIds: ["arkadium", "shadegap", "spotify"],
+        featuredIds: ["orbit", "arkadium", "shadegap"],
         byId: function (id) {
             for (var i = 0; i < projects.length; i++) {
                 if (projects[i].id === id) return projects[i];

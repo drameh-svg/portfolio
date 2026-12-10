@@ -17,6 +17,7 @@
     }
 
     function projectHref(project) {
+        if (project.page) return project.page;
         return "project.html?id=" + encodeURIComponent(project.id);
     }
 
@@ -128,6 +129,7 @@
             var project = data.byId(id);
             if (!project) return "";
             var n = ("0" + (index + 1)).slice(-2);
+            if (project.kicker) n = n + " · " + escapeHtml(project.kicker);
             var meta = data.labelsFor(project).join(" · ");
             if (project.year) meta = project.year + " · " + meta;
             return '<a class="feat-card" href="' + projectHref(project) + '">' +
@@ -533,6 +535,10 @@
         var project = data.byId(params.get("id"));
         if (!project) {
             mount.innerHTML = '<div class="wrap case"><p>That project is not on this site.</p><p><a class="case-back" href="projects.html">Back to all work</a></p></div>';
+            return;
+        }
+        if (project.page) {
+            window.location.replace(project.page);
             return;
         }
         document.title = project.title + " — Zeinab Drameh";

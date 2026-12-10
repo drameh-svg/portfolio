@@ -4,6 +4,7 @@ Static site. Upload the whole folder.
 
 ```
 index.html       home: hero, clients, featured work, practice, about, contact
+orbit.html       long-scroll semester project (Orbit by Glow Gadget)
 projects.html    “See more work” — full archive with category filters
 project.html     individual project page (?id=slug)
 featured.html    redirects to index.html#work
