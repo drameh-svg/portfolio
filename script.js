@@ -177,7 +177,7 @@
         var counter = document.getElementById("deck-counter");
         if (!stage || !filters || !data) return;
 
-        var currentFilter = "all";
+        var currentFilter = "data-ml";
         var currentIndex = 0;
         var slideMarkup = '<a class="project-slide" href="#projects" data-pos="center">' +
             '<div class="slide-media"></div>' +

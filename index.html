@@ -76,19 +76,23 @@
             </div>
         </section>
 
-        <section class="band" id="work" data-rise>
+       <section class="band" id="work" data-rise>
             <div class="wrap">
                 <div class="band-head">
                     <div>
-                        <p class="eyebrow">Selected</p>
-                        <h2>Featured work</h2>
+                        <p class="eyebrow">Work</p>
+                        <h2>Projects</h2>
                     </div>
-                    <a class="text-link" href="projects.html">See more work</a>
                 </div>
-                <div id="home-featured" class="feat-list"></div>
-                <p class="more-work">
-                    <a class="btn" href="projects.html">See more work</a>
-                </p>
+                <div class="project-filters" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+                <div id="projects">
+                    <div class="deck">
+                        <button type="button" class="deck-arrow prev" aria-label="Previous project">←</button>
+                        <div class="deck-stage" id="deck-stage"></div>
+                        <button type="button" class="deck-arrow next" aria-label="Next project">→</button>
+                    </div>
+                    <p class="deck-counter" id="deck-counter"></p>
+                </div>
             </div>
         </section>
 
